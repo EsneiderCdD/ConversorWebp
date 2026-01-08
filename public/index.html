@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convertidor a WebP</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>Optimizador de Imágenes</h1>
+            <p>Convierte tus PNG y JPG a WebP sin perder calidad.</p>
+        </header>
+
+        <main>
+            <div class="upload-area" id="drop-zone">
+                <i class="fa-solid fa-cloud-arrow-up icon-upload"></i>
+                <h3>Arrastra tus imágenes aquí</h3>
+                <p>o</p>
+                <button class="btn-select" id="btn-select">Seleccionar Archivos</button>
+                <input type="file" id="file-input" multiple accept="image/png, image/jpeg, image/jpg" hidden>
+            </div>
+
+            <div class="file-list hidden" id="file-list">
+                <!-- Los archivos seleccionados aparecerán aquí -->
+            </div>
+
+            <div class="actions hidden" id="actions">
+                <button class="btn-primary" id="btn-convert">
+                    <i class="fa-solid fa-bolt"></i> Convertir y Descargar
+                </button>
+            </div>
+        </main>
+        
+        <div class="status-message" id="status-message"></div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
